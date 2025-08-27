@@ -1,0 +1,10 @@
+grafana:
+  adminPassword: "admin123"
+  service:
+    type: NodePort
+  additionalDataSources:
+    - name: Loki
+      type: loki
+      url: http://loki.loki.svc.cluster.local:3100
+      access: proxy
+      isDefault: false
