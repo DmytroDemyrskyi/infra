@@ -15,7 +15,7 @@ provider "kubernetes" {
 
 resource "kubernetes_namespace" "demo" {
   metadata {
-    name = "demo"
+    name = "julianikv"
   }
 }
 
@@ -28,7 +28,7 @@ resource "kubernetes_secret" "app_secret" {
 
   data = {
     USERNAME = "admin"
-    PASSWORD = "123"
+    PASSWORD = "48789644086"
   }
 
   type = "Opaque"
